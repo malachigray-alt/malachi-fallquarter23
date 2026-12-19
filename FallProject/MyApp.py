@@ -30,7 +30,34 @@ reportcard = [
 # create a home page for our flask app (website)
 @app.route ('/') #the route for the home page 
 def index():
-    return  render_template("index.html")
+    return  render_template("index.html", pillars = reportcard)
+
+@app.route ('/ethical') #the route for the home page 
+def ethical():
+    for pillar in reportcard:
+        if pillar["name"]=="ethical":
+            return  render_template("ethical.html", pillar=pillar)
+
+@app.route ('/philantropy') #the route for the home page 
+def philanthropy():
+    for pillar in reportcard:
+        if pillar["name"] == "philanthropic":
+            return  render_template("philanthropic.html", pillar=pillar)
+
+@app.route ('/econmic') #the route for the home page 
+def economic():
+    for pillar in reportcard:
+        if pillar ["name"] == "economic":
+            return  render_template("economic.html", pillar=pillar)
+
+@app.route ('/legal') #the route for the home page 
+def legal():
+    for pillar in reportcard:
+        if pillar["name"] == "legal":
+            return  render_template("legal.html", pillar=pillar)
+
+
+
 
 if __name__ == '__main__':
     app.run(debug = True)

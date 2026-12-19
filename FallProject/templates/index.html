@@ -10,8 +10,18 @@
 {% endblock %}
 
 {% block body %}
-    <!-- Body Code goes here! -->
-    <p>This will be an extensive research project on Disney</p>
+  {% for pillar in pillars %}
+
+  <div class="csr-card">
+    <h2>{{ pillar ["name"]}}</h2>
+
+    </h3>grade {{ pillar ["grade"] }}</h3>
+
+    </P>{{pillar["research"] }}</p>
+
+    </div>
+
+    {% endfor%}
 {% endblock %}
 
 {% block footer %}

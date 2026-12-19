@@ -8,7 +8,7 @@ href="{{ url_for('static', filename='bootstrap-6.0.0-alpha.2-dist/css/bootstrap.
 
 <nav class="navbar md:navbar-expand bg-1">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
+    <a class="navbar-brand" href="#">CSR Report Card</a>
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
     </button>
@@ -20,10 +20,19 @@ href="{{ url_for('static', filename='bootstrap-6.0.0-alpha.2-dist/css/bootstrap.
       <div class="drawer-body mb-2 md:mb-0">
         <ul class="nav navbar-nav me-auto">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="{{ url_for('index')}}">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
+            <a class="nav-link" href="{{ url_for('ethical')}}">ethical</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ url_for('economic')}}">economic</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ url_for('legal')}}">legal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ url_for('philanthropy')}}">philanthropy</a>
           </li>
           <li class="nav-item">
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
@@ -36,9 +45,7 @@ href="{{ url_for('static', filename='bootstrap-6.0.0-alpha.2-dist/css/bootstrap.
               <a class="menu-item" href="#">Something else here</a>
             </div>
           </li>
-          <li class="nav-item">
-            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-          </li>
+          
         </ul>
         <form class="hstack gap-2" role="search">
           <input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
